@@ -1,0 +1,21 @@
+{
+  "name": "x-houstonfeed",
+  "version": "1.0.0",
+  "description": "Houston real-time traffic pipeline — ingests Twitter, extracts with GPT-4o-mini, geocodes with Google Maps",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
